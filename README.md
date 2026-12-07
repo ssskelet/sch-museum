@@ -53,10 +53,19 @@ src/
 
 ## Публикация на GitHub Pages
 
-1. Создайте репозиторий и загрузите проект в ветку `main`.
-2. В репозитории откройте **Settings → Pages**.
-3. В разделе **Build and deployment → Source** выберите **GitHub Actions**.
-4. Сделайте push в `main` — workflow `.github/workflows/deploy.yml` соберёт сайт
+Локальный git-репозиторий уже инициализирован, первый коммит создан. Осталось
+подключить свой репозиторий на GitHub:
+
+```bash
+git remote add origin https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ.git
+git push -u origin main
+```
+
+Дальше:
+
+1. В репозитории откройте **Settings → Pages**.
+2. В разделе **Build and deployment → Source** выберите **GitHub Actions**.
+3. Сделайте push в `main` — workflow `.github/workflows/deploy.yml` соберёт сайт
    и опубликует папку `dist`.
 
 В `vite.config.js` стоит `base: './'`, поэтому сайт корректно работает и в
