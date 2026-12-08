@@ -35,8 +35,8 @@ export function Heroes() {
               <img
                 src={asset('chichov-portrait.jpg')}
                 alt="Портрет Владимира Тимофеевича Чичова в военной форме"
-                width="256"
-                height="328"
+                width="760"
+                height="988"
                 loading="lazy"
               />
             </div>
