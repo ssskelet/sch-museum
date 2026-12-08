@@ -33,7 +33,7 @@ export function Heroes() {
           <div className="hero-card__frame">
             <div className="hero-card__photo">
               <img
-                src={asset('chichov-portrait.jpg')}
+                src={asset('chichov-portrait.jpg?v=2')}
                 alt="Портрет Владимира Тимофеевича Чичова в военной форме"
                 width="760"
                 height="988"
