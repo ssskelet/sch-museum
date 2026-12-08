@@ -876,6 +876,293 @@ button {
   color: var(--muted);
 }
 
+/* ---------- Heroes ---------- */
+
+.section--heroes {
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 253, 248, 0.94), transparent 46%),
+    linear-gradient(180deg, rgba(248, 242, 231, 0.5), rgba(239, 228, 210, 0.42));
+  border-top: 1px solid rgba(176, 138, 79, 0.16);
+  border-bottom: 1px solid rgba(176, 138, 79, 0.16);
+}
+
+.heroes-banner {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px clamp(18px, 4vw, 46px);
+  max-width: 1040px;
+  margin: 0 auto 52px;
+  padding: 18px clamp(20px, 4vw, 44px);
+  overflow: hidden;
+  border: 1px solid rgba(226, 190, 120, 0.85);
+  border-radius: 6px;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(255, 224, 158, 0.18), transparent 54%),
+    linear-gradient(100deg, #451010 0%, #7a1418 38%, #681013 64%, #3b090b 100%);
+  box-shadow:
+    0 18px 40px rgba(74, 20, 20, 0.18),
+    inset 0 0 0 1px rgba(255, 244, 214, 0.16);
+}
+
+.heroes-banner::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(240, 207, 138, 0.34);
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.heroes-banner__brand {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding-left: 24px;
+  color: #fff8ea;
+  line-height: 1;
+  text-align: left;
+}
+
+.heroes-banner__brand::before {
+  content: '';
+  position: absolute;
+  top: 1px;
+  bottom: 1px;
+  left: 0;
+  width: 8px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #cf2b2b 0 33%, #cf2b2b 33% 66%, #2f8a4b 66% 100%);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.heroes-banner__brand-top {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.7vw, 1.32rem);
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+.heroes-banner__brand-bottom {
+  font-size: clamp(0.62rem, 1vw, 0.78rem);
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.heroes-banner__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 3.4vw, 2.7rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.05;
+  color: #e8c77a;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow:
+    0 1px 0 #f7e4b0,
+    0 3px 0 #5b1717,
+    0 5px 12px rgba(0, 0, 0, 0.45),
+    0 0 26px rgba(232, 199, 122, 0.24);
+}
+
+.heroes-banner__star {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(232, 199, 122, 0.8);
+  transform: rotate(45deg);
+}
+
+.heroes__head {
+  margin-bottom: 44px;
+}
+
+.hero-card {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-card__frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(170px, 0.78fr) minmax(0, 1.22fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 44px);
+  padding: clamp(20px, 3.4vw, 34px);
+  overflow: hidden;
+  border: 2px solid #d8b36d;
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(255, 220, 150, 0.14), transparent 42%),
+    linear-gradient(135deg, #6d1114 0%, #84191b 44%, #5c0d10 100%);
+  box-shadow:
+    0 26px 60px rgba(74, 20, 20, 0.22),
+    inset 0 0 0 1px rgba(255, 239, 202, 0.22);
+}
+
+.hero-card__frame::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(240, 207, 138, 0.42);
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.hero-card__photo {
+  position: relative;
+  z-index: 1;
+  justify-self: center;
+  width: 100%;
+  max-width: 300px;
+  padding: 7px;
+  border: 1px solid #d8b36d;
+  background: #fffdf7;
+  box-shadow:
+    0 12px 26px rgba(0, 0, 0, 0.28),
+    0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+.hero-card__photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 61 / 78;
+  object-fit: cover;
+}
+
+.hero-card__identity {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.hero-card__badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid rgba(232, 199, 122, 0.5);
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #f2d79b;
+}
+
+.hero-card__identity h3 {
+  margin-top: 12px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 3.4vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: 0.01em;
+  color: #efcf8d;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+}
+
+.hero-card__identity h3 span {
+  display: block;
+}
+
+.hero-card__dates {
+  margin-top: 16px;
+  font-family: var(--font-serif);
+  font-size: clamp(0.92rem, 1.6vw, 1.1rem);
+  color: #fff6e4;
+}
+
+.hero-card__rank {
+  margin-top: 10px;
+  max-width: 34ch;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  color: rgba(255, 246, 228, 0.78);
+}
+
+.hero-card__story {
+  max-width: 760px;
+  margin: 38px auto 0;
+  padding: 0 clamp(2px, 1vw, 12px);
+}
+
+.hero-card__kicker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+
+.hero-card__kicker::after {
+  content: '';
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(176, 138, 79, 0.42), transparent);
+}
+
+.hero-card__story > p:not(.hero-card__kicker) {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+
+.hero-card__story > p:not(.hero-card__kicker):first-of-type {
+  margin-top: 0;
+}
+
+.hero-card__awards {
+  margin-top: 28px;
+  padding: 20px 24px;
+  border: 1px solid rgba(176, 138, 79, 0.24);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 12px 12px 0;
+  background: rgba(255, 253, 248, 0.72);
+}
+
+.hero-card__awards-title {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.hero-card__awards ul {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-card__awards li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.hero-card__awards li::before {
+  content: '';
+  position: absolute;
+  top: 0.6em;
+  left: 2px;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--gold);
+  transform: rotate(45deg);
+}
+
 /* ---------- Museum ---------- */
 
 .museum {
@@ -1198,6 +1485,11 @@ button {
     gap: 44px;
   }
 
+  .hero-card__frame {
+    grid-template-columns: minmax(150px, 0.7fr) minmax(0, 1.3fr);
+    gap: 26px;
+  }
+
   .section {
     padding: 84px 0;
   }
@@ -1206,6 +1498,53 @@ button {
 @media (max-width: 720px) {
   .cards {
     grid-template-columns: 1fr;
+  }
+
+  .heroes-banner {
+    gap: 10px 18px;
+    margin-bottom: 40px;
+    padding: 16px 18px;
+  }
+
+  .heroes-banner__star {
+    display: none;
+  }
+
+  .heroes-banner__title {
+    flex-basis: 100%;
+    order: 2;
+  }
+
+  .hero-card__frame {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .hero-card__photo {
+    max-width: 250px;
+  }
+
+  .hero-card__badge {
+    margin-inline: auto;
+  }
+
+  .hero-card__identity h3 span {
+    display: inline;
+  }
+
+  .hero-card__identity h3 span + span::before {
+    content: ' ';
+  }
+
+  .hero-card__rank {
+    max-width: 42ch;
+    margin-inline: auto;
+  }
+
+  .hero-card__story {
+    margin-top: 32px;
   }
 
   .site-footer__inner {
@@ -1346,6 +1685,40 @@ button {
 
   .card {
     padding: 24px 22px;
+  }
+
+  .heroes-banner {
+    padding: 14px 16px;
+  }
+
+  .heroes-banner__brand {
+    padding-left: 18px;
+  }
+
+  .hero-card__frame {
+    padding: 22px 16px 24px;
+  }
+
+  .hero-card__photo {
+    max-width: 210px;
+  }
+
+  .hero-card__identity h3 {
+    font-size: clamp(1.45rem, 7vw, 1.9rem);
+  }
+
+  .hero-card__story {
+    margin-top: 28px;
+    padding: 0;
+  }
+
+  .hero-card__story > p:not(.hero-card__kicker) {
+    font-size: 0.91rem;
+    line-height: 1.68;
+  }
+
+  .hero-card__awards {
+    padding: 18px 18px 18px 20px;
   }
 
   .museum-card {

@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Footer } from './components/Footer.jsx'
 import { Header } from './components/Header.jsx'
 import { Hero } from './components/Hero.jsx'
+import { Heroes } from './components/Heroes.jsx'
 import { Legacy } from './components/Legacy.jsx'
 import { Museum } from './components/Museum.jsx'
 import { Timeline } from './components/Timeline.jsx'
@@ -55,6 +56,7 @@ export default function App() {
         <Hero />
         <Timeline />
         <Legacy />
+        <Heroes />
         <Museum />
       </main>
       <Footer />
