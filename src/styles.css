@@ -1222,6 +1222,177 @@ button {
   transform: rotate(45deg);
 }
 
+/* ---------- Podvig (stand) ---------- */
+
+.podvig {
+  position: relative;
+  padding: clamp(16px, 2.6vw, 34px);
+  border: 1px solid rgba(110, 92, 52, 0.45);
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(255, 252, 240, 0.5), transparent 62%),
+    linear-gradient(180deg, #e9e1cc 0%, #ded5bd 46%, #e6ddc6 100%);
+  box-shadow:
+    0 30px 70px rgba(74, 55, 25, 0.16),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.podvig::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(150, 126, 82, 0.4);
+  pointer-events: none;
+}
+
+.podvig__banner {
+  position: relative;
+  padding: clamp(16px, 2.4vw, 30px) clamp(18px, 4vw, 52px) clamp(18px, 2.6vw, 32px);
+  background:
+    radial-gradient(120% 150% at 50% 0%, rgba(255, 214, 138, 0.16), transparent 55%),
+    linear-gradient(135deg, #6f1215 0%, #851a1d 46%, #5c0e11 100%);
+  border: 2px solid #d8b36d;
+  box-shadow:
+    0 16px 36px rgba(74, 20, 20, 0.28),
+    inset 0 0 0 1px rgba(255, 239, 202, 0.25);
+  text-align: center;
+}
+
+.podvig__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 4.1vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  color: #ecc986;
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .podvig__title {
+    background: linear-gradient(180deg, #f8e5b2 8%, #e8c47f 52%, #c99e52 96%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    filter: drop-shadow(0 1px 0 rgba(60, 10, 10, 0.55));
+  }
+}
+
+.podvig__mark {
+  display: block;
+  width: 7px;
+  height: 7px;
+  margin: 12px auto 0;
+  border: 1px solid rgba(240, 207, 138, 0.8);
+  transform: rotate(45deg);
+}
+
+.podvig__inner {
+  padding: clamp(22px, 3.2vw, 42px) clamp(6px, 1.4vw, 18px) clamp(6px, 1vw, 14px);
+}
+
+.podvig__lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 0.36fr);
+  align-items: start;
+  gap: clamp(20px, 3.4vw, 48px);
+}
+
+.podvig__text {
+  min-width: 0;
+}
+
+.podvig__text p,
+.podvig__quote {
+  font-family: var(--font-serif);
+  font-size: clamp(0.95rem, 1.25vw, 1.08rem);
+  line-height: 1.64;
+  color: #35302a;
+}
+
+.podvig__text p + p,
+.podvig__text blockquote + p {
+  margin-top: 0.85em;
+}
+
+.podvig__quote {
+  margin: 0.85em 0 0;
+  padding-left: clamp(14px, 2vw, 26px);
+  font-style: italic;
+  color: #3a342c;
+}
+
+.podvig__portrait {
+  margin: 0;
+  padding: 6px;
+  border: 1px solid rgba(120, 96, 55, 0.5);
+  background: #fffdf7;
+  box-shadow: 0 12px 26px rgba(60, 45, 20, 0.18);
+}
+
+.podvig__portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.podvig__people {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 2.6vw, 34px) clamp(14px, 2vw, 26px);
+  margin: clamp(26px, 3.4vw, 44px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.podvig-person {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  align-items: start;
+  gap: clamp(8px, 1vw, 12px);
+  min-width: 0;
+}
+
+.podvig-person__photo {
+  padding: 4px;
+  border: 1px solid rgba(120, 96, 55, 0.45);
+  background: #fffdf7;
+  box-shadow: 0 6px 14px rgba(60, 45, 20, 0.15);
+}
+
+.podvig-person__photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.podvig-person__caption {
+  font-size: clamp(0.72rem, 0.95vw, 0.84rem);
+  line-height: 1.45;
+  color: #40382e;
+}
+
+.podvig-person__caption strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.06em;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #2e2822;
+}
+
+.podvig__closing {
+  max-width: 66ch;
+  margin: clamp(28px, 4vw, 52px) auto 0;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.75vw, 1.32rem);
+  line-height: 1.5;
+  color: #35302a;
+}
+
 /* ---------- Museum ---------- */
 
 .museum {
@@ -1499,6 +1670,14 @@ button {
   .fact {
     padding: 0 20px;
   }
+
+  .podvig__lead {
+    grid-template-columns: minmax(0, 1fr) minmax(140px, 0.3fr);
+  }
+
+  .podvig__people {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 900px) {
@@ -1620,6 +1799,30 @@ button {
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
+  }
+
+  .podvig {
+    padding: 14px;
+  }
+
+  .podvig::before {
+    inset: 5px;
+  }
+
+  .podvig__inner {
+    padding: 22px 4px 6px;
+  }
+
+  .podvig__lead {
+    grid-template-columns: 1fr;
+  }
+
+  .podvig__portrait {
+    max-width: 220px;
+  }
+
+  .podvig__people {
+    gap: 18px 16px;
   }
 }
 
@@ -1792,6 +1995,33 @@ button {
 
   .hero-card__awards {
     padding: 18px 18px 18px 20px;
+  }
+
+  .podvig {
+    padding: 10px;
+  }
+
+  .podvig::before {
+    inset: 4px;
+  }
+
+  .podvig__inner {
+    padding: 18px 2px 4px;
+  }
+
+  .podvig__people {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .podvig-person {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .podvig-person__caption {
+    font-size: 0.76rem;
   }
 
   .museum-card {

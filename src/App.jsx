@@ -5,6 +5,7 @@ import { Hero } from './components/Hero.jsx'
 import { Heroes } from './components/Heroes.jsx'
 import { Legacy } from './components/Legacy.jsx'
 import { Museum } from './components/Museum.jsx'
+import { Podvig } from './components/Podvig.jsx'
 import { Timeline } from './components/Timeline.jsx'
 
 export default function App() {
@@ -57,6 +58,7 @@ export default function App() {
         <Timeline />
         <Legacy />
         <Heroes />
+        <Podvig />
         <Museum />
       </main>
       <Footer />

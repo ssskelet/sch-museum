@@ -8,6 +8,7 @@ const links = [
   { href: '#path', label: 'Жизненный путь' },
   { href: '#legacy', label: 'Наследие' },
   { href: '#heroes', label: 'Герои' },
+  { href: '#podvig', label: 'Подвиг' },
   { href: '#museum', label: 'О музее' },
 ]
 
