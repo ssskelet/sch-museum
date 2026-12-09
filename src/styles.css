@@ -982,7 +982,13 @@ button {
   margin-bottom: 44px;
 }
 
+.hero-cards {
+  display: grid;
+  gap: clamp(56px, 7vw, 88px);
+}
+
 .hero-card {
+  width: 100%;
   max-width: 900px;
   margin: 0 auto;
 }
@@ -1029,10 +1035,12 @@ button {
 }
 
 .hero-card__photo img {
+  display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 61 / 78;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
+  object-position: center top;
 }
 
 .hero-card__identity {
