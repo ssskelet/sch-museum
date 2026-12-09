@@ -37,7 +37,8 @@ function LivingPortrait() {
             <video
               ref={videoRef}
               className={`portrait__video${ready ? ' is-ready' : ''}`}
-              src={asset('example.webm')}
+              src={asset('mitropolit-lp.mp4')}
+              poster={asset('mitropolit-lp-poster.jpg')}
               muted
               loop
               playsInline
