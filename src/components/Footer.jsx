@@ -22,7 +22,7 @@ export function Footer() {
         </div>
 
         <nav className="site-footer__nav" aria-label="Навигация в подвале">
-          <a href="#about">О митрополите</a>
+          <a href="#about">О Митрополите</a>
           <a href="#path">Жизненный путь</a>
           <a href="#legacy">Наследие</a>
           <a href="#heroes">Герои</a>

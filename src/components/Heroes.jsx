@@ -45,7 +45,7 @@ export function Heroes() {
             </div>
 
             <div className="hero-card__identity">
-              <p className="hero-card__badge">Герой рядом</p>
+              <p className="hero-card__badge">Герои рядом</p>
               <h3 id="hero-card-name">
                 {hero.name.map((line) => (
                   <span key={line}>{line}</span>

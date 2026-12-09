@@ -4,7 +4,7 @@ import { asset } from '../lib/asset.js'
 import { Icon } from './Icon.jsx'
 
 const links = [
-  { href: '#about', label: 'О митрополите' },
+  { href: '#about', label: 'О Митрополите' },
   { href: '#path', label: 'Жизненный путь' },
   { href: '#legacy', label: 'Наследие' },
   { href: '#heroes', label: 'Герои' },
