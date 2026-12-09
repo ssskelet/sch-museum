@@ -1,9 +1,12 @@
+import { useState } from 'react'
 import { heroes } from '../data/content.js'
 import { asset } from '../lib/asset.js'
 import { Ornament } from './Ornament.jsx'
 
 export function Heroes() {
   const { banner, eyebrow, title, lead, hero } = heroes
+  const [expanded, setExpanded] = useState(false)
+  const storyId = 'hero-card-story'
 
   return (
     <section className="section section--heroes" id="heroes" aria-labelledby="heroes-title">
@@ -53,7 +56,40 @@ export function Heroes() {
             </div>
           </div>
 
-          <div className="hero-card__story">
+          <div className="hero-card__actions">
+            <button
+              type="button"
+              className="hero-card__toggle"
+              aria-expanded={expanded}
+              aria-controls={storyId}
+              onClick={() => setExpanded((value) => !value)}
+            >
+              <span>{expanded ? 'Свернуть' : 'Читать полностью'}</span>
+              <svg
+                className="hero-card__toggle-icon"
+                viewBox="0 0 16 16"
+                width="12"
+                height="12"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M3 6l5 5 5-5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div
+            className={`hero-card__story${expanded ? ' is-open' : ''}`}
+            id={storyId}
+            hidden={!expanded}
+          >
             <p className="hero-card__kicker">Боевой путь и заслуги</p>
             {hero.paragraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>

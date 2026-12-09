@@ -1084,10 +1084,61 @@ button {
   color: rgba(255, 246, 228, 0.78);
 }
 
+.hero-card__actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.hero-card__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 30px;
+  border: 1px solid rgba(176, 138, 79, 0.55);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.9);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.hero-card__toggle:hover {
+  border-color: var(--gold);
+  background: #fffdf8;
+  box-shadow: 0 12px 26px rgba(74, 20, 20, 0.12);
+}
+
+.hero-card__toggle:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.hero-card__toggle-icon {
+  flex: 0 0 auto;
+  transition: transform 0.25s ease;
+}
+
+.hero-card__toggle[aria-expanded='true'] .hero-card__toggle-icon {
+  transform: rotate(180deg);
+}
+
 .hero-card__story {
   max-width: 760px;
-  margin: 38px auto 0;
+  margin: 32px auto 0;
   padding: 0 clamp(2px, 1vw, 12px);
+}
+
+.hero-card__story.is-open {
+  animation: reveal-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .hero-card__kicker {
@@ -1547,6 +1598,10 @@ button {
     margin-top: 32px;
   }
 
+  .hero-card__actions {
+    margin-top: 26px;
+  }
+
   .site-footer__inner {
     flex-direction: column;
     align-items: flex-start;
@@ -1710,6 +1765,16 @@ button {
   .hero-card__story {
     margin-top: 28px;
     padding: 0;
+  }
+
+  .hero-card__actions {
+    margin-top: 22px;
+  }
+
+  .hero-card__toggle {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
   }
 
   .hero-card__story > p:not(.hero-card__kicker) {
