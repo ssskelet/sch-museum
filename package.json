@@ -3,10 +3,12 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Школьный музей, посвящённый митрополиту Филарету (Вахромееву)",
+  "description": "Исторический музей «Память поколений», посвящённый митрополиту Филарету (Вахромееву)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "prebuild": "node scripts/fetch-plan.mjs",
+    "plan:update": "node scripts/fetch-plan.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

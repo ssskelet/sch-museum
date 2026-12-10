@@ -26,7 +26,10 @@ export function Footer() {
           <a href="#path">Жизненный путь</a>
           <a href="#legacy">Наследие</a>
           <a href="#heroes">Герои</a>
+          <a href="#podvig">Подвиг</a>
+          <a href="#oldtown">Старый Минск</a>
           <a href="#museum">О музее</a>
+          <a href="#plan">План работы</a>
         </nav>
       </div>
 

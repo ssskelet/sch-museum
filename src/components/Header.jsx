@@ -46,7 +46,10 @@ export function Header() {
           </span>
           <span className="brand__text">
             <span className="brand__eyebrow">{meta.school}</span>
-            <span className="brand__title">{meta.museum}</span>
+            <span className="brand__title">
+              <span className="brand__title-full">{meta.museum}</span>
+              <span className="brand__title-short">{meta.museumShort}</span>
+            </span>
           </span>
         </a>
 
