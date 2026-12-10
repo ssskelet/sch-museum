@@ -89,8 +89,6 @@ export const legacy = [
 ]
 
 export const heroes = {
-  eyebrow: 'Беларусь помнит',
-  title: 'Герои Беларуси',
   banner: {
     brandTop: 'Беларусь',
     brandBottom: 'помнит!',

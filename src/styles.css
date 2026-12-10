@@ -995,10 +995,6 @@ button {
   transform: rotate(45deg);
 }
 
-.heroes__head {
-  margin-bottom: 44px;
-}
-
 .hero-cards {
   display: grid;
   gap: clamp(56px, 7vw, 88px);

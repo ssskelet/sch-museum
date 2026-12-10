@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { heroes } from '../data/content.js'
 import { asset } from '../lib/asset.js'
-import { Ornament } from './Ornament.jsx'
 
 function HeroCard({ hero }) {
   const [expanded, setExpanded] = useState(false)
@@ -82,10 +81,10 @@ function HeroCard({ hero }) {
 }
 
 export function Heroes() {
-  const { banner, eyebrow, title, items } = heroes
+  const { banner, items } = heroes
 
   return (
-    <section className="section section--heroes" id="heroes" aria-labelledby="heroes-title">
+    <section className="section section--heroes" id="heroes" aria-label="Герои рядом">
       <div className="container">
         <div className="heroes-banner" aria-hidden="true" data-reveal>
           <span className="heroes-banner__brand">
@@ -95,16 +94,6 @@ export function Heroes() {
           <span className="heroes-banner__star" aria-hidden="true" />
           <span className="heroes-banner__title">{banner.title}</span>
           <span className="heroes-banner__star" aria-hidden="true" />
-        </div>
-
-        <div className="section-head section-head--center heroes__head" data-reveal>
-          <p className="eyebrow eyebrow--center">
-            <span className="eyebrow__line" aria-hidden="true" />
-            {eyebrow}
-            <span className="eyebrow__line" aria-hidden="true" />
-          </p>
-          <h2 id="heroes-title">{title}</h2>
-          <Ornament />
         </div>
 
         <div className="hero-cards">
