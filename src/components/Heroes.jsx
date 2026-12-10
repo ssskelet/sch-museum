@@ -82,7 +82,7 @@ function HeroCard({ hero }) {
 }
 
 export function Heroes() {
-  const { banner, eyebrow, title, lead, items } = heroes
+  const { banner, eyebrow, title, items } = heroes
 
   return (
     <section className="section section--heroes" id="heroes" aria-labelledby="heroes-title">
@@ -104,7 +104,6 @@ export function Heroes() {
             <span className="eyebrow__line" aria-hidden="true" />
           </p>
           <h2 id="heroes-title">{title}</h2>
-          <p className="section-head__lead">{lead}</p>
           <Ornament />
         </div>
 
